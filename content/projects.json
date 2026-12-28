@@ -1,0 +1,122 @@
+[
+  {
+    "title": "CARousel",
+    "id": "carousel",
+    "subtitle": "Automated Rotary Parking System",
+    "summary": "A working model of a rotary parking tower: six cars, one bay.",
+    "intro": "Full-size rotary parking towers are heavy steel machines. This working model runs on a 3D-printed drivetrain, with an industrial controller and a live web dashboard.",
+    "selected": true,
+    "cover": "uploads/carousel-machine.jpg",
+    "coverCaption": "The real machine",
+    "skills": [
+      "PLC",
+      "Connected systems",
+      "Electronics",
+      "3D printing"
+    ],
+    "facts": [
+      {
+        "label": "My role",
+        "value": "Electrical, controller program, dashboard"
+      },
+      {
+        "label": "Team",
+        "value": "Two people"
+      },
+      {
+        "label": "Where",
+        "value": "Capstone, Seneca Polytechnic"
+      },
+      {
+        "label": "When",
+        "value": "Fall 2026"
+      }
+    ],
+    "photos": [
+      {
+        "image": "uploads/carousel-machine.jpg",
+        "caption": "The whole machine, with the control panel in front"
+      },
+      {
+        "image": "uploads/chain_on_sprocket.jpg",
+        "caption": "The printed chain on its sprocket"
+      },
+      {
+        "image": "uploads/arps_electrical_1.jpg",
+        "caption": "The wired control panel"
+      },
+      {
+        "image": "uploads/PCB1_Soldered.jpg",
+        "caption": "Printed Circuit Board (PCB) #1"
+      },
+      {
+        "image": "uploads/PCB2_Soldered.jpg",
+        "caption": "PCB #2"
+      },
+      {
+        "image": "uploads/IoT_OperatorDashboard_wPLC.png",
+        "caption": "The dashboard, Operator page"
+      },
+      {
+        "image": "uploads/IoT_UserDashboard_wPLC.png",
+        "caption": "The dashboard, Drivers page"
+      },
+      {
+        "image": "uploads/QR_scan.png",
+        "caption": "A QR card being scanned"
+      }
+    ],
+    "video": "https://youtu.be/eNdqLdTf6CU?si=A3dl_idDv0Mf_BTz",
+    "connections": [
+      {
+        "title": "QR card scanner",
+        "text": "One card per carrier. Scanning it asks for that car.",
+        "link": "USB"
+      },
+      {
+        "title": "Laptop",
+        "text": "Node-RED serves a driver page and an operator page. MQTT messaging keeps both up to date.",
+        "link": "Ethernet"
+      },
+      {
+        "title": "Controller (PLC)",
+        "text": "CLICK PLUS. Runs the sequence and safety checks.",
+        "link": "Wiring"
+      },
+      {
+        "title": "Machine",
+        "text": "Four sensors in. Motor, gate, lock and buzzer out."
+      }
+    ],
+    "myWork": [
+      "Electrical build, from the 120 V power entry to the field wiring",
+      "Two circuit boards: gate servo, and motor and lock signals",
+      "The controller program",
+      "The dashboard, messaging and QR card retrieval"
+    ],
+    "teamWork": [
+      "3D-printed chains, sprockets and carriers",
+      "Aluminum frame",
+      "Mechanical assembly"
+    ],
+    "problems": [
+      {
+        "title": "The chain would not sit in the sprocket",
+        "problem": "Our first sprockets had 18 teeth, but the printed chain has rollers 50 mm apart. The rollers could not drop between the teeth.",
+        "fix": "At that wheel size, a 50 mm chain needs exactly 6 teeth. After the redesign, the loop ran forward for 5 minutes without skipping, even with three cars on one side."
+      },
+      {
+        "title": "One carrier is not a whole number of motor steps",
+        "problem": "A full loop is 25,600 motor pulses. Split across six carriers, that is 4,266.7, so rounding would add a small error on every move.",
+        "fix": "The controller looks up each carrier's exact position in a table. A sensor also counts carriers as they pass and stops the machine if the count is wrong."
+      },
+      {
+        "title": "A stuck gate could make it forget a car",
+        "problem": "Our first sequence recorded a car at the very end. A gate fault before that point would have lost it.",
+        "fix": "We moved that step to the moment the gate starts closing, so a fault can stop the machine without losing track of a car."
+      }
+    ],
+    "next": "Read licence plates with a camera, so drivers would not need a card.",
+    "demo": "carousel"
+  }
+]

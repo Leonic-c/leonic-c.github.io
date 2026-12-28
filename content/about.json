@@ -1,0 +1,90 @@
+{
+  "intro": "I graduated from Seneca Polytechnic in December 2026. I like work where the wiring, the code and the mechanics have to come together.",
+  "photo": "uploads/arps_electrical_1.jpg",
+  "photoCaption": "The control panel I wired for CARousel",
+  "skills": [
+    {
+      "name": "Controllers (PLC)",
+      "details": "CLICK PLUS, Allen-Bradley and Siemens. Ladder logic and structured text.",
+      "usedIn": "CARousel: the full parking and retrieval sequence, with fault checks"
+    },
+    {
+      "name": "Connected systems",
+      "details": "Node-RED, MQTT and Modbus TCP.",
+      "usedIn": "CARousel: live driver and operator pages"
+    },
+    {
+      "name": "Electronics",
+      "details": "Circuit board design, control panel wiring and sensors.",
+      "usedIn": "CARousel: two circuit boards and the control panel"
+    },
+    {
+      "name": "Robotics and motion",
+      "details": "KUKA robots, stepper and servo motors.",
+      "usedIn": "CARousel: stepper drive and servo gate"
+    },
+    {
+      "name": "Design software",
+      "details": "Siemens NX, AutoCAD and Autodesk Fusion.",
+      "usedIn": "CARousel: circuit boards in Fusion, panel layout in NX"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Microsoft Certified: Azure Fundamentals",
+      "issuer": "Microsoft",
+      "date": "August 2026",
+      "link": "https://www.credly.com/badges/ade1bbf0-da3c-41f7-b554-877152ced8b6/public_url"
+    },
+    {
+      "name": "KUKA Robotics Applications",
+      "issuer": "KUKA",
+      "date": "August 2026",
+      "link": "https://drive.google.com/file/d/1t8Kldn_CivknQttkEghROBy745zHL7zQ/view?usp=sharing"
+    },
+    {
+      "name": "KUKA Robotics Basics",
+      "issuer": "KUKA",
+      "date": "April 2026",
+      "link": "https://drive.google.com/file/d/1VE_ojLfK8pHN3KyweoDU9vcg9aYWHy7k/view?usp=sharing"
+    },
+    {
+      "name": "Industrial Internet of Things",
+      "issuer": "Siemens Digital Industries Software",
+      "date": "April 2026",
+      "link": "https://drive.google.com/file/d/1IYbyV6QW0S0W037w4TH9d900fpKVE7KN/view?usp=sharing"
+    },
+    {
+      "name": "Siemens Mechatronic Systems Certification Program (SMSCP) Assistant",
+      "issuer": "Siemens Digital Industries Software",
+      "date": "February 2026",
+      "link": "https://drive.google.com/file/d/1b-lrdwWHj-eXaSsjMytZjKjxgvKvEZiF/view?usp=sharing"
+    },
+    {
+      "name": "Totally Integrated Automation",
+      "issuer": "Siemens Digital Industries Software",
+      "date": "December 2025",
+      "link": "https://drive.google.com/file/d/1vxCgokz2jZd_9XNzTzQK5008PWetaP5s/view?usp=sharing"
+    },
+    {
+      "name": "Control Systems Fundamentals",
+      "issuer": "Siemens Digital Industries Software",
+      "date": "August 2025",
+      "link": "https://drive.google.com/file/d/1MR-BSfDKKK5HVPfXhcimsbC2wxuE9TCC/view?usp=sharing"
+    },
+    {
+      "name": "Eplan Certified Student (ECS)",
+      "issuer": "Eplan",
+      "date": "August 2025",
+      "link": "https://drive.google.com/file/d/15wKijc2Y-c1rt8vpPHX5__hCYCitJIBz/view?usp=sharing"
+    }
+  ],
+  "education": [
+    {
+      "credential": "Electromechanical Engineering Technology - Automation",
+      "school": "Seneca Polytechnic",
+      "dates": "Sep 2024 - Dec 2026",
+      "details": "CGPA - 4.0/4.0\nPresident's Honour List - 6 of 7 semesters"
+    }
+  ]
+}
