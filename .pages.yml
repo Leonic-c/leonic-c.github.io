@@ -1,0 +1,126 @@
+# Tells Pages CMS which forms to show. You should not need to edit this file.
+media:
+  input: uploads
+  output: uploads
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: id, label: Page address, type: string, description: "Short, lowercase, hyphens instead of spaces. Example: robot-arm. Leave empty to use the title."}
+      - {name: subtitle, label: Subtitle, type: string}
+      - {name: summary, label: One-sentence summary, type: string, required: true}
+      - {name: intro, label: Introduction, type: text, description: One or two sentences at the top of the project page.}
+      - {name: selected, label: Show under Selected projects, type: boolean, default: true}
+      - {name: cover, label: Main photo, type: image}
+      - {name: coverCaption, label: Main photo caption, type: string}
+      - {name: skills, label: Skills used, type: string, list: true, description: "These become the filter buttons, so spell them the same way each time."}
+      - name: facts
+        label: Quick facts
+        type: object
+        list: {collapsible: {summary: "{fields.label}"}}
+        fields:
+          - {name: label, label: Label, type: string}
+          - {name: value, label: Value, type: string}
+      - name: photos
+        label: Photos
+        type: object
+        list: {collapsible: {summary: "{fields.caption}"}}
+        fields:
+          - {name: image, label: Photo, type: image}
+          - {name: caption, label: Caption, type: string}
+      - {name: video, label: YouTube link, type: string}
+      - name: connections
+        label: How it is connected
+        type: object
+        list: {collapsible: {summary: "{fields.title}"}}
+        fields:
+          - {name: title, label: Name, type: string}
+          - {name: text, label: What it does, type: text}
+          - {name: link, label: Connection to the next one, type: string}
+      - {name: myWork, label: What I did, type: string, list: true}
+      - {name: teamWork, label: What my teammates did, type: string, list: true}
+      - name: problems
+        label: Problems solved
+        type: object
+        list: {collapsible: {summary: "{fields.title}"}}
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: problem, label: Problem, type: text}
+          - {name: fix, label: Fix, type: text}
+      - {name: next, label: What comes next, type: text}
+      - {name: demo, label: Demo, type: string, hidden: true}
+  - name: about
+    label: About page
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - {name: intro, label: Introduction, type: text}
+      - {name: photo, label: Photo, type: image}
+      - {name: photoCaption, label: Photo caption, type: string}
+      - name: skills
+        label: Skills
+        type: object
+        list: {collapsible: {summary: "{fields.name}"}}
+        fields:
+          - {name: name, label: Skill, type: string}
+          - {name: details, label: Details, type: text}
+          - {name: usedIn, label: Where you used it, type: string}
+      - name: certifications
+        label: Certifications
+        type: object
+        list: {collapsible: {summary: "{fields.name}"}}
+        fields:
+          - {name: name, label: Name, type: string}
+          - {name: issuer, label: Issued by, type: string}
+          - {name: date, label: Date, type: string}
+          - {name: link, label: Link to verify, type: string}
+      - name: education
+        label: Education
+        type: object
+        list: {collapsible: {summary: "{fields.credential}"}}
+        fields:
+          - {name: credential, label: Credential, type: string}
+          - {name: school, label: School, type: string}
+          - {name: dates, label: Dates, type: string}
+          - {name: details, label: Honours or details, type: text}
+      - name: work
+        label: Work
+        type: object
+        list: {collapsible: {summary: "{fields.title}"}}
+        fields:
+          - {name: title, label: Job title, type: string}
+          - {name: employer, label: Employer, type: string}
+          - {name: dates, label: Dates, type: string}
+          - {name: details, label: What you did, type: text}
+  - name: site
+    label: Home page and contact
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - {name: headline, label: Headline, type: string}
+      - {name: tagline, label: Line under the headline, type: text}
+      - name: highlights
+        label: Key facts on the home page
+        description: The certification count is added by itself.
+        type: object
+        list: {collapsible: {summary: "{fields.title}"}}
+        fields:
+          - {name: title, label: Fact, type: string}
+          - {name: text, label: Detail, type: string}
+      - {name: contactLine, label: Line in the blue Get in touch band, type: string}
+      - {name: email, label: Email, type: string}
+      - {name: linkedin, label: LinkedIn link, type: string}
+      - {name: github, label: GitHub link, type: string}
+      - {name: resume, label: Résumé PDF, type: file, description: Use a PDF. Word files cannot be shown on the page.}
+      - {name: formLink, label: Contact form link, type: string, description: The address your form service gives you.}
+      - {name: showMore, label: Show the more-projects card, type: boolean, description: Appears at the end of the Projects page.}
+      - {name: moreTitle, label: More-projects title, type: string}
+      - {name: moreText, label: More-projects text, type: text}
+      - {name: showPlaceholders, label: Show the dashed placeholder boxes, type: boolean, description: Turn this off before you share the site.}
