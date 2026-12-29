@@ -70,7 +70,7 @@
     "design": [
       {
         "title": "Mechanical",
-        "text": "The parts were modelled in Siemens NX, and most of them were 3D-printed. Standard parts, such as the motor, bearings and pulleys, were bought.",
+        "text": "Sarman modelled the parts in Siemens NX and 3D-printed most of them. He machined the shafts and tension blocks from aluminum. Standard parts, such as the motor, bearings and pulleys, were bought.",
         "afterConnections": false,
         "items": [
           {
@@ -334,20 +334,24 @@
       }
     ],
     "myWork": [
-      "Electrical build, from the 120 V power entry to the field wiring",
-      "Two circuit boards: gate servo, and motor and lock signals",
-      "The controller program",
-      "The dashboard, messaging and QR card retrieval"
+      "Led the full electrical and controls build, from the first schematic to the finished machine",
+      "Designed the electrical system and laid out the control panel in Siemens NX",
+      "Built and wired the panel, from the 120 V power entry to the sensors and motor",
+      "Designed and built two circuit boards, for the gate servo and for the motor and lock signals",
+      "Wrote the PLC program, with more than 100 rungs of ladder logic, and its GRAFCET charts",
+      "Built the Node-RED dashboard, MQTT messaging and QR card retrieval"
     ],
     "teammates": [
       {
         "name": "Sarman Gurung",
         "link": "https://www.linkedin.com/in/sarman-gurung-663172287/",
         "work": [
-          "NX digital twin for mechanical build",
-          "3D-printed chains, sprockets and carriers",
-          "Machined aluminum frames, aluminum rods and blocks",
-          "Mechanical assembly"
+          "Led the full mechanical build, from the first model to the finished machine",
+          "Modelled the mechanical design in Siemens NX as a digital twin",
+          "Designed and 3D-printed the chains, sprockets, carriers and nearly every other printed part",
+          "Machined the aluminum shafts and the tension blocks that keep the chains tight",
+          "Sized and sourced the belt, pulleys, couplers and bearings",
+          "Built the frame and assembled the machine"
         ]
       }
     ],
