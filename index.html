@@ -2,8 +2,8 @@
 <html lang="en-CA"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Leonic's portfolio</title>
-<meta name="description" content="Leonic builds and programs automated systems: controls, electronics and robotics projects.">
+<title>Ye Htet Myat Oo | portfolio</title>
+<meta name="description" content="Ye Htet Myat Oo builds and programs automated systems: controls, electronics and robotics projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
@@ -40,7 +40,7 @@ nav .right .btn,nav .right>.theme{display:none}nav .right a{padding:12px 4px}
 #links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:4px max(5vw,18px) 12px}#links.open{display:flex}#links .ph{display:flex}
 #links>*{padding:13px 0;font-size:18px;border-top:1px solid var(--line);width:100%}#links>:first-child{border:0}#links .theme{border-radius:0;border-color:var(--line) transparent transparent;margin:0;justify-content:space-between;font-weight:500;min-height:54px}}
 </style>
-<nav aria-label="Main"><div class="in"><a class="name" href="#home">Leonic</a>
+<nav aria-label="Main"><div class="in"><a class="name" href="#home">Ye Htet</a>
 <div id="links"><a class="ph" href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a class="ph" href="#contact">Get in touch</a><button class="theme ph" aria-label="Switch between light and dark">Light or dark mode<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></div>
 <div class="right"><a data-cv href="#resume">Résumé</a><a class="btn" href="#contact">Get in touch</a><button class="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button><button id="menu" aria-expanded="false" aria-controls="links">Menu</button></div></div></nav>
 
@@ -57,6 +57,7 @@ nav .right .btn,nav .right>.theme{display:none}nav .right a{padding:12px 4px}
 @media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr);grid-template-areas:"say" "latest" "facts";grid-template-rows:none}.hl li{grid-template-columns:minmax(0,1fr)}.hero .say p{font-size:18px;margin:14px 0 22px}}
 </style>
 <section class="band hero" id="home"><div class="in"><div class="say">
+<p style="margin:0 0 12px">Ye Htet Myat Oo</p>  
 <h1 id="headline">I build and program automated systems</h1>
 <p id="tagline">Electromechanical Engineering Technology at Seneca Polytechnic. Controls, electronics and robotics.</p>
 <div class="row"><a class="btn main" href="#projects">View projects</a><span id="cv"></span></div></div>
@@ -346,7 +347,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 function route(){menu(false);const h=location.hash.slice(1)||'home',p=PROJECTS.find(x=>x.id===h),v=p?'proj':{projects:'list',about:'about',contact:'contact',resume:'cv'}[h]||'home';
   for(const n of['home','list','about','contact','proj','cv'])$(`#${n}view`).hidden=n!==v;$('#close').hidden=v==='contact';
   const on=p||v==='list'?'projects':v==='cv'?'resume':v;$$('nav a[href],footer .fl a[href^="#"]').forEach(a=>a.classList.contains('name')||(a.getAttribute('href')==='#'+on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')));
-  document.title=p?`${p.title}, by Leonic`:v==='home'?"Leonic's portfolio":`${{list:'Projects',about:'About',contact:'Get in touch',cv:'Résumé'}[v]}, Leonic`;
+  document.title=p?`${p.title}, by Ye Htet Myat Oo`:v==='home'?"Ye Htet Myat Oo | portfolio":`${{list:'Projects',about:'About',contact:'Get in touch',cv:'Résumé'}[v]}, Ye Htet Myat Oo`;
   if(p)page(p);if(v==='list')list();if(v==='cv')resume();scrollTo(0,0)}
 addEventListener('hashchange',route);
 $$('.theme').forEach(b=>b.addEventListener('click',()=>{const r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch{}}));
