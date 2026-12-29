@@ -4,7 +4,7 @@
     "id": "carousel",
     "subtitle": "Automated Rotary Parking System",
     "summary": "A working model of a rotary parking tower: six cars, one bay.",
-    "intro": "Full-size rotary parking towers are heavy steel machines. This working model runs on a 3D-printed drivetrain, with an industrial controller and a live web dashboard.",
+    "intro": "A working model of a rotary parking tower: six cars, one bay, on a 3D-printed chain drive run by an industrial controller.",
     "selected": true,
     "cover": "uploads/carousel-machine.jpg",
     "coverCaption": "The real machine",
@@ -21,7 +21,7 @@
       },
       {
         "label": "Team",
-        "value": "Two people"
+        "value": "Ye Htet Myat Oo and Sarman Gurung"
       },
       {
         "label": "Where",
@@ -32,41 +32,259 @@
         "value": "Fall 2026"
       }
     ],
-    "photos": [
+    "award": {
+      "title": "SenecaTechSparks Technical Award",
+      "text": "In recognition of Outstanding Achievement in TPJ653, the final-semester capstone course of the Electromechanical Engineering Technology - Automation program. Presented at Seneca Polytechnic’s Applied Technology Design Showcase in December 2026.",
+      "image": "uploads/award.jpg",
+      "caption": "On stage with the award plaques"
+    },
+    "why": {
+      "title": "Why we built it",
+      "text": "A surface lot needs ground for every car. A commercial rotary tower can hold up to 20 cars on the area of about two parking spaces, but it’s a heavy steel machine.\n\nWe asked if the same parking cycle could run on a 3D-printed chain drive, controlled by an industrial PLC (programmable logic controller). It can: 10 out of 10 repeat moves stopped within ±1 mm.",
+      "source": "Mutrade, rotary parking system",
+      "sourceLink": "https://www.mutrade.com/rotary-parking-system.html"
+    },
+    "video": "https://youtu.be/eNdqLdTf6CU?si=A3dl_idDv0Mf_BTz",
+    "results": [
       {
-        "image": "uploads/carousel-machine.jpg",
-        "caption": "The whole machine, with the control panel in front"
+        "value": "10/10",
+        "label": "homing runs stopped at the same point, within ±1 mm"
       },
       {
-        "image": "uploads/chain_on_sprocket.jpg",
-        "caption": "The printed chain on its sprocket"
+        "value": "10/10",
+        "label": "repeat moves stopped at the same point, within ±1 mm"
       },
       {
-        "image": "uploads/arps_electrical_1.jpg",
-        "caption": "The wired control panel"
+        "value": "60/60",
+        "label": "carriers counted by the sensor in 10 full loops"
       },
       {
-        "image": "uploads/PCB1_Soldered.jpg",
-        "caption": "Printed Circuit Board (PCB) #1"
+        "value": "6/6",
+        "label": "carriers where the lock pin dropped fully into place"
       },
       {
-        "image": "uploads/PCB2_Soldered.jpg",
-        "caption": "PCB #2"
-      },
-      {
-        "image": "uploads/IoT_OperatorDashboard_wPLC.png",
-        "caption": "The dashboard, Operator page"
-      },
-      {
-        "image": "uploads/IoT_UserDashboard_wPLC.png",
-        "caption": "The dashboard, Drivers page"
-      },
-      {
-        "image": "uploads/QR_scan.png",
-        "caption": "A QR card being scanned"
+        "value": "20/20",
+        "label": "correct gate sensor readings"
       }
     ],
-    "video": "https://youtu.be/eNdqLdTf6CU?si=A3dl_idDv0Mf_BTz",
+    "design": [
+      {
+        "title": "Mechanical",
+        "text": "The parts were modelled in Siemens NX, and most of them were 3D-printed. Standard parts, such as the motor, bearings and pulleys, were bought.",
+        "items": [
+          {
+            "title": "Printed chain",
+            "text": "One of the two loops, 24 pitches of 50 mm. The six triangles hold the carriers.",
+            "model": "uploads/chain.glb",
+            "size": "half"
+          },
+          {
+            "title": "Carrier",
+            "text": "The linkages at the front and back keep the tray level. This model has an earlier tray size; the printed tray is 180 × 80 mm.",
+            "model": "uploads/carrier.glb",
+            "size": "half"
+          },
+          {
+            "title": "Whole machine",
+            "text": "Two chain loops carry six carriers past one bay, with a ramp and a boom gate.",
+            "image": "uploads/nx-machine.png",
+            "size": "third"
+          },
+          {
+            "title": "Final sprocket",
+            "text": "Six teeth, so each gap sits exactly one chain pitch from the next.",
+            "image": "uploads/nx-sprocket.png",
+            "size": "third"
+          },
+          {
+            "title": "Printed sprockets and chain",
+            "text": "One sprocket has six notches for the lock pin, one drives the other chain, and one is a top wheel that turns on a bearing.",
+            "image": "uploads/parts-chain-sprockets.jpg",
+            "size": "third"
+          },
+          {
+            "title": "Carrier parts",
+            "text": "Tray, holder, linkages and collars, next to an assembled carrier.",
+            "image": "uploads/parts-carrier.jpg",
+            "size": "half",
+            "more": true
+          },
+          {
+            "title": "Main shaft",
+            "text": "Two drive sprockets, a belt pulley and two bearings. This photo shows an early sprocket, before the 6-tooth design.",
+            "image": "uploads/main-shaft.jpg",
+            "size": "half",
+            "more": true
+          },
+          {
+            "title": "Mounts, gate and ramp",
+            "text": "Motor mount, lock holder, sensor and switch holders, gate arm and entry ramp.",
+            "image": "uploads/parts-mounts.jpg",
+            "size": "third",
+            "more": true
+          },
+          {
+            "title": "Chain on its sprocket",
+            "text": "A top sprocket on its aluminum tension block.",
+            "image": "uploads/chain_on_sprocket.jpg",
+            "size": "third",
+            "more": true
+          },
+          {
+            "title": "Model cars",
+            "text": "Printed to fit the carriers.",
+            "image": "uploads/model-cars.jpg",
+            "size": "third",
+            "more": true
+          }
+        ]
+      },
+      {
+        "title": "Electrical",
+        "text": "120 VAC comes in, a 24 VDC supply feeds four fused branches, and every wire is numbered at both ends. The first schematic was drawn in EPLAN. This as-built revision was generated with a Python script, which made changes easier to track.",
+        "items": [
+          {
+            "title": "Power distribution",
+            "text": "One fuse per branch: controller and sensors, motor driver, lock, and the 5 V supply.",
+            "image": "uploads/schematic-power.png",
+            "size": "half"
+          },
+          {
+            "title": "Control panel",
+            "text": "The power supply, fuses, controller, relay and motor driver, on one rail.",
+            "image": "uploads/arps_electrical_1.jpg",
+            "size": "half"
+          },
+          {
+            "title": "Controller inputs",
+            "text": "Home switch, carrier sensor, car sensor and gate switch.",
+            "image": "uploads/schematic-inputs.png",
+            "size": "half"
+          },
+          {
+            "title": "Controller outputs",
+            "text": "Motor driver, lock relay, gate and buzzer.",
+            "image": "uploads/schematic-outputs.png",
+            "size": "half"
+          }
+        ],
+        "files": [
+          {
+            "label": "All 9 schematic sheets (PDF)",
+            "file": "uploads/CARousel_Electrical_Schematics.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Circuit boards",
+        "text": "Two boards, each 2 × 2 in and single-sided, designed in Autodesk Fusion.",
+        "items": [
+          {
+            "title": "Board 1: gate servo",
+            "text": "Keeps the controller’s 24 V signal away from the 5 V servo electronics.",
+            "image": "uploads/PCB1_Soldered.jpg",
+            "size": "third"
+          },
+          {
+            "title": "Board 1 schematic",
+            "text": "An optocoupler passes the signal as light. A resettable fuse and two diodes protect the inputs.",
+            "image": "uploads/pcb1-schematic.png",
+            "size": "third"
+          },
+          {
+            "title": "Board 1 layout",
+            "text": "All copper on one side.",
+            "image": "uploads/pcb1-layout.png",
+            "size": "third"
+          },
+          {
+            "title": "Board 2: motor and lock signals",
+            "text": "Matches the controller’s 24 V outputs to the motor driver.",
+            "image": "uploads/PCB2_Soldered.jpg",
+            "size": "third"
+          },
+          {
+            "title": "Board 2 schematic",
+            "text": "Two resistors limit the driver current. Two diodes absorb the spikes from the relay and the lock.",
+            "image": "uploads/pcb2-schematic.png",
+            "size": "third"
+          },
+          {
+            "title": "Board 2 layout",
+            "text": "All copper on one side.",
+            "image": "uploads/pcb2-layout.png",
+            "size": "third"
+          }
+        ]
+      },
+      {
+        "title": "PLC program",
+        "text": "Ladder logic for a CLICK PLUS controller, in more than 100 rungs: a main program and five subroutines, called on every scan. One register holds the current step, and its number matches the sequence chart.",
+        "items": [
+          {
+            "title": "Parking sequence",
+            "text": "A GRAFCET, the standard step chart for machine sequences. Every check that fails jumps to step 90, the safe fault step.",
+            "image": "uploads/grafcet-parking.png",
+            "size": "tall"
+          },
+          {
+            "title": "Find the nearest empty carrier",
+            "text": "Checks the carrier at the bay first, then one away on each side, then two, then the opposite one.",
+            "image": "uploads/plc-nearest-empty.png",
+            "size": "half"
+          },
+          {
+            "title": "Turn the shorter way",
+            "text": "Three carriers or fewer going forward means forward. Otherwise the loop turns backward.",
+            "image": "uploads/plc-shorter-way.png",
+            "size": "half"
+          },
+          {
+            "title": "Catch faults",
+            "text": "Two of the checks: the sensor counted the wrong number of carriers, or the gate isn’t closed while the loop is unlocked.",
+            "image": "uploads/plc-faults.png",
+            "size": "half"
+          },
+          {
+            "title": "Share rungs between both jobs",
+            "text": "Parking uses steps 10 to 19 and retrieval uses 30 to 39. MOD 20 gives both the same number, so they run on the same rungs.",
+            "image": "uploads/plc-shared-rungs.png",
+            "size": "half"
+          }
+        ],
+        "files": [
+          {
+            "label": "All 3 sequence charts (PDF)",
+            "file": "uploads/CARousel_GRAFCET.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Dashboard",
+        "afterConnections": true,
+        "text": "Two web pages, one for drivers and one for the operator. Node-RED reads the controller every 250 ms and keeps both pages up to date.",
+        "items": [
+          {
+            "title": "Drivers page",
+            "text": "Park a car, or collect one by slot number or QR card.",
+            "image": "uploads/dashboard-drivers.png",
+            "size": "half"
+          },
+          {
+            "title": "Operator page",
+            "text": "Start, stop and reset, with live sensors, outputs, faults and an event log.",
+            "image": "uploads/dashboard-operator.png",
+            "size": "half"
+          },
+          {
+            "title": "Collecting a car with a QR card",
+            "text": "The scan sends the same request as typing the slot number, so the PLC program didn’t need to change.",
+            "image": "uploads/qr-scan.jpg",
+            "size": "full"
+          }
+        ]
+      }
+    ],
     "connections": [
       {
         "title": "QR card scanner",
@@ -88,22 +306,11 @@
         "text": "Four sensors in. Motor, gate, lock and buzzer out."
       }
     ],
-    "myWork": [
-      "Electrical build, from the 120 V power entry to the field wiring",
-      "Two circuit boards: gate servo, and motor and lock signals",
-      "The controller program",
-      "The dashboard, messaging and QR card retrieval"
-    ],
-    "teamWork": [
-      "3D-printed chains, sprockets and carriers",
-      "Aluminum frame",
-      "Mechanical assembly"
-    ],
     "problems": [
       {
         "title": "The chain would not sit in the sprocket",
-        "problem": "Our first sprockets had 18 teeth, but the printed chain has rollers 50 mm apart. The rollers could not drop between the teeth.",
-        "fix": "At that wheel size, a 50 mm chain needs exactly 6 teeth. After the redesign, the loop ran forward for 5 minutes without skipping, even with three cars on one side."
+        "problem": "Our first sprockets had 18 teeth, but the printed chain has rollers 50 mm apart. The rollers could not drop between the teeth.",
+        "fix": "At that wheel size, a 50 mm chain needs exactly 6 teeth. After the redesign, the loop ran forward for 5 minutes without skipping, even with three cars on one side."
       },
       {
         "title": "One carrier is not a whole number of motor steps",
@@ -116,7 +323,25 @@
         "fix": "We moved that step to the moment the gate starts closing, so a fault can stop the machine without losing track of a car."
       }
     ],
+    "myWork": [
+      "Electrical build, from the 120 V power entry to the field wiring",
+      "Two circuit boards: gate servo, and motor and lock signals",
+      "The controller program",
+      "The dashboard, messaging and QR card retrieval"
+    ],
+    "teammates": [
+      {
+        "name": "Sarman Gurung",
+        "link": "",
+        "work": [
+          "3D-printed chains, sprockets and carriers",
+          "Aluminum frame",
+          "Mechanical assembly"
+        ]
+      }
+    ],
     "next": "Read licence plates with a camera, so drivers would not need a card.",
+    "credit": "Designed and built by Ye Htet Myat Oo and Sarman Gurung at Seneca Polytechnic, 2026. If this inspires your project, please credit us and link to this page.\n\nThis was a student prototype with 120 V wiring, so please don’t use the drawings as a safe build guide.",
     "demo": "carousel"
   }
 ]
