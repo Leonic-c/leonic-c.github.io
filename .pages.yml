@@ -33,7 +33,57 @@ content:
         fields:
           - {name: image, label: Photo, type: image}
           - {name: caption, label: Caption, type: string}
+      - name: award
+        label: Award
+        type: object
+        fields:
+          - {name: title, label: Award name, type: string}
+          - {name: text, label: What it was for, type: text}
+          - {name: image, label: Photo, type: image}
+          - {name: caption, label: Photo caption, type: string}
+      - name: why
+        label: Why we built it
+        type: object
+        fields:
+          - {name: title, label: Heading, type: string}
+          - {name: text, label: Text, type: text}
+          - {name: source, label: Source name, type: string}
+          - {name: sourceLink, label: Source link, type: string}
       - {name: video, label: YouTube link, type: string}
+      - name: results
+        label: Results
+        type: object
+        list: {collapsible: {summary: "{fields.value} {fields.label}"}}
+        fields:
+          - {name: value, label: Number, type: string}
+          - {name: label, label: What it means, type: string}
+      - name: design
+        label: Design sections
+        description: Each one is a section on the page with its own pictures, 3D models and files.
+        type: object
+        list: {collapsible: {summary: "{fields.title}"}}
+        fields:
+          - {name: title, label: Heading, type: string, required: true}
+          - {name: text, label: Introduction, type: text}
+          - {name: afterConnections, label: Show the connection diagram just before this section, type: boolean}
+          - name: items
+            label: Pictures and 3D models
+            type: object
+            list: {collapsible: {summary: "{fields.title}"}}
+            fields:
+              - {name: title, label: Title, type: string, required: true}
+              - {name: text, label: Text, type: text}
+              - {name: image, label: Picture, type: image}
+              - {name: model, label: 3D model (.glb file), type: file, description: Use this instead of a picture.}
+              - {name: more, label: Hide behind the See more button, type: boolean}
+              - {name: size, label: Size on a computer, type: select, default: half, options: {values: [half, third, full, tall]}}
+          - name: files
+            label: Files to open
+            type: object
+            list: {collapsible: {summary: "{fields.label}"}}
+            fields:
+              - {name: label, label: Button text, type: string}
+              - {name: file, label: File, type: file}
       - name: connections
         label: How it is connected
         type: object
@@ -43,16 +93,24 @@ content:
           - {name: text, label: What it does, type: text}
           - {name: link, label: Connection to the next one, type: string}
       - {name: myWork, label: What I did, type: string, list: true}
-      - {name: teamWork, label: What my teammates did, type: string, list: true}
+      - name: teammates
+        label: Teammates
+        type: object
+        list: {collapsible: {summary: "{fields.name}"}}
+        fields:
+          - {name: name, label: Name, type: string, description: Ask before adding someone else.}
+          - {name: link, label: LinkedIn link, type: string}
+          - {name: work, label: What they did, type: string, list: true}
       - name: problems
-        label: Problems solved
+        label: Challenges overcome
         type: object
         list: {collapsible: {summary: "{fields.title}"}}
         fields:
           - {name: title, label: Title, type: string}
           - {name: problem, label: Problem, type: text}
           - {name: fix, label: Fix, type: text}
-      - {name: next, label: What comes next, type: text}
+      - {name: next, label: What we would add next, type: text}
+      - {name: credit, label: Credit note, type: text, description: Shown at the bottom of the page. Leave it empty to hide it.}
       - {name: demo, label: Demo, type: string, hidden: true}
   - name: about
     label: About page
