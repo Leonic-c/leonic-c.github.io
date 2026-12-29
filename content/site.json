@@ -14,8 +14,9 @@
   "contactLine": "Questions about my work? I'd like to hear from you.",
   "email": "o.yehtetmyat@gmail.com",
   "linkedin": "https://www.linkedin.com/in/leoyehtet/",
+  "resume": "uploads/YeHtetMyatOo_Resume.pdf",
   "showMore": true,
   "moreTitle": "More projects on the way",
   "moreText": "I'm writing up my earlier projects and will add them here one by one.",
-  "showPlaceholders": true
+  "showPlaceholders": false
 }
